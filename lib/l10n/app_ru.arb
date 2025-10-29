@@ -1,0 +1,7 @@
+{
+  "@@locale": "ru",
+  "appName": "Калькулятор чаевых",
+  "totalAmount": "Счёт:",
+  "tips": "Чаевые {percent}%: {amount}",
+  "total": "Итого к оплате: {total}"
+}

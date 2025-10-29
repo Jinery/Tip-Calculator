@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "appName": "Tip Calculator",
+  "totalAmount": "Price:",
+  "tips": "Tips {percent}%: {amount}",
+  "total": "Total: {total}"
+}
