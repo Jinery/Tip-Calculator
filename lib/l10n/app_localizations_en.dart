@@ -16,7 +16,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String tips(Object amount, Object percent) {
-    return 'Tips ($percent)%: $amount';
+    return 'Tips $percent%: $amount';
   }
 
   @override

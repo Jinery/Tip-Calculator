@@ -16,7 +16,7 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String tips(Object amount, Object percent) {
-    return 'Чаевые ($percent)%: $amount';
+    return 'Чаевые $percent%: $amount';
   }
 
   @override

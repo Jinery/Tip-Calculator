@@ -1,3 +1,10 @@
+/// Tip Calculator - Flutter application for calculating tips
+///
+/// Copyright (c) 2025 Jinery
+/// Licensed under MIT License
+///
+/// {@category Application}
+
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';

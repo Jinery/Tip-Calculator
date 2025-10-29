@@ -113,7 +113,7 @@ abstract class AppLocalizations {
   /// No description provided for @tips.
   ///
   /// In en, this message translates to:
-  /// **'Tips ({percent})%: {amount}'**
+  /// **'Tips {percent}%: {amount}'**
   String tips(Object amount, Object percent);
 
   /// No description provided for @total.
