@@ -32,7 +32,7 @@ A beautiful and intuitive tip calculator built with Flutter. Calculate tips quic
 #### Option 2: Build from Source
 ```bash
 # Clone the repository
-git clone https://github.com/Jinery/tip_calculator.git
+git clone https://github.com/Jinery/Tip-Calculator.git
 
 # Navigate to project directory
 cd tip-calculator
